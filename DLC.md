@@ -61,7 +61,12 @@ Zo kan je bijvoorbeeld het icoontje van de terminal aanpassen vanuit Primic!
 </div>
 ```
 
+In prismic heb ik een element aangemaakt waar je afbeeldingen in kan neerzetten. Die worden dan verstuurd via prismic.io naar `+server.svelte.js` en dan naar `+page.svelte`.
+
+Het is niet veel maar het heeft even geduurd voordat ik het doorhad. Omdat ik het hier begreep betekende het dat ik het op een grote schaal kon toepassen in de squad page.
 
 ## Testen
+Ik heb heel veel getest met de verbinding tussen prismic.io en SvelteKit. Dit omdat ik niet helemaal doorhad wat de rol van de `uid` was binnen de page die ik gemaakt had in prismic.io. Nu ik dat eenmaal snapte had ik die fout niet meer gemaakt in mijn andere project.
 
 ## Integreren
+Doormiddel van app.netlify.com kunnen we de sveltekit omgeving hosten met sveltekit geinstalleerd.
