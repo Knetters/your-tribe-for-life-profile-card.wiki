@@ -51,6 +51,17 @@ export const createClient = (config = {}) => {
 };
 ```
 
+Zo kan je bijvoorbeeld het icoontje van de terminal aanpassen vanuit Primic!
+```html
+<div class="row">
+  <div id="applicationIcon" class="terminal-application-icon">
+    <img class="terminal-icon" src="{data.icon.url}" alt="Terminal icon">
+    <h1>Terminal</h1>
+  </div>
+</div>
+```
+
+
 ## Testen
 
 ## Integreren
